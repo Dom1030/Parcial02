@@ -1,0 +1,47 @@
+[
+  {
+    "id": "p-9ef8429a",
+    "nombre": "Prueba Mac",
+    "telefono": "+57 300 000 0000",
+    "email": "prueba@ejemplo.com",
+    "direccion": "Calle X",
+    "edad": 30,
+    "fotoUrl": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?w=800&q=80"
+  },
+  {
+    "id": "p-001",
+    "nombre": "David Osorio Montoya",
+    "telefono": "+57 312 331 95 65",
+    "email": "david.osorio@example.com",
+    "direccion": "Calle 45 #22-13, Pereira, Colombia",
+    "edad": 33,
+    "fotoUrl": "https://instagram.feoh4-4.fna.fbcdn.net/v/t51.2885-19/482297951_1878257329377826_3055498230493241591_n.jpg?stp=dst-jpg_s320x320_tt6&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby4xMDgwLmMxIn0&_nc_ht=instagram.feoh4-4.fna.fbcdn.net&_nc_cat=110&_nc_oc=Q6cZ2QGg1XpWi6W_otumlXsAWLnnDggyTrd8i9frQZLHTqWgl4n-Qubs_wQWkdHAeiwpE1s&_nc_ohc=msA9lm1RId8Q7kNvwGXesBs&_nc_gid=oUve_LftgsPteqTiPpslFA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afe1VwmAXfyJaaAyG_rLJ97ItYEGgjuJBJHCIvNn9d9h2A&oe=68FB78AE&_nc_sid=8b3546"
+  },
+  {
+    "id": "p-002",
+    "nombre": "Ana María López",
+    "telefono": "+57 310 456 78 90",
+    "email": "ana.lopez@example.com",
+    "direccion": "Calle 30 #10-20, Bogotá, Colombia",
+    "edad": 28,
+    "fotoUrl": "https://media.gettyimages.com/id/2151797806/es/foto/new-york-new-york-camila-cabello-attends-the-2024-met-gala-celebrating-sleeping-beauties.jpg?s=612x612&w=gi&k=20&c=q0Gv_w3xB-LgcI2Jm5JtQABs0uCMgSoDLYMqYW3JVmc="
+  },
+  {
+    "id": "p-001",
+    "nombre": "Sofía Morales",
+    "telefono": "+57 310 555 0001",
+    "email": "sofia.morales@example.com",
+    "direccion": "Calle 12 #45-09, Medellín",
+    "edad": 29,
+    "fotoUrl": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&q=80"
+  },
+  {
+    "id": "p-002",
+    "nombre": "Daniel Ospina",
+    "telefono": "+57 311 987 2345",
+    "email": "daniel.ospina@example.com",
+    "direccion": "Carrera 8 #34-12, Bogotá",
+    "edad": 33,
+    "fotoUrl": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=800&q=80"
+  }
+]
